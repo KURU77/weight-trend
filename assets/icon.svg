@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="体重トレンド">
+  <rect x="0" y="0" width="512" height="512" rx="112.64" fill="#2a78d6"/>
+  <rect x="69.12" y="140.8" width="53.76" height="53.76" rx="26.88" fill="#ffffff" fill-opacity="0.52"/>
+  <rect x="148.48" y="181.76" width="53.76" height="53.76" rx="26.88" fill="#ffffff" fill-opacity="0.66"/>
+  <rect x="227.84" y="215.04" width="53.76" height="53.76" rx="26.88" fill="#ffffff" fill-opacity="0.8"/>
+  <rect x="307.2" y="266.24" width="53.76" height="53.76" rx="26.88" fill="#ffffff" fill-opacity="0.9"/>
+  <rect x="376.32" y="302.08" width="76.8" height="76.8" rx="38.4" fill="#ffffff" fill-opacity="1"/>
+</svg>
